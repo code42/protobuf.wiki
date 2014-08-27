@@ -6,7 +6,7 @@ Protocol Buffers are a way of encoding structured data in an efficient yet exten
 
 ==Latest Updates==
 
-[https://github.com/xfxyjwf/testgithub/blob/master/CHANGES.txt]
+[https://github.com/google/protobuf/blob/master/CHANGES.txt]
 
 ==Documentation==
 
