@@ -1,22 +1,33 @@
-=Protocol Buffers=
+Protocol Buffers
+================
 
-==What is it?==
+What is it?
+-----------
 
 Protocol Buffers are a way of encoding structured data in an efficient yet extensible format.  Google uses Protocol Buffers for almost all of its internal RPC protocols and file formats.
 
-==Latest Updates==
+Latest Updates
+--------------
 
-[https://github.com/google/protobuf/blob/master/CHANGES.txt]
+https://github.com/google/protobuf/blob/master/CHANGES.txt
 
-==Documentation==
+Documentation
+-------------
 
-[https://developers.google.com/protocol-buffers/docs/overview Read the documentation.]
+[Read the documentation.](https://developers.google.com/protocol-buffers/docs/overview)
 
-==Discussion==
+Download
+--------
 
-[http://groups.google.com/group/protobuf Visit the discussion group.]
+[Download the latest version.](https://code.google.com/p/protobuf/wiki//p/protobuf/wiki/Download?tm=2?tm=2)
 
-==Quick Example==
+Discussion
+----------
+
+[Visit the discussion group.](http://groups.google.com/group/protobuf)
+
+Quick Example
+-------------
 
 You write a `.proto` file like this:
 
@@ -30,18 +41,21 @@ Then you compile it with `protoc`, the protocol buffer compiler, to produce code
 
 Then, if you are using C++, you use that code like this:
 
-<pre>Person person;
+```cpp
+Person person;
 person.set_id(123);
 person.set_name("Bob");
 person.set_email("bob@example.com");
 
 fstream out("person.pb", ios::out | ios::binary | ios::trunc);
 person.SerializeToOstream(&out);
-out.close();</pre>
+out.close();
+```
 
 Or like this:
 
-<pre>Person person;
+```cpp
+Person person;
 fstream in("person.pb", ios::in | ios::binary);
 if (!person.ParseFromIstream(&in)) {
   cerr << "Failed to parse person.pb." << endl;
@@ -52,6 +66,7 @@ cout << "ID: " << person.id() << endl;
 cout << "name: " << person.name() << endl;
 if (person.has_email()) {
   cout << "e-mail: " << person.email() << endl;
-}</pre>
+}
+```
 
-For a more complete example, see the [https://developers.google.com/protocol-buffers/docs/tutorials tutorials].
+For a more complete example, see the [tutorials](https://developers.google.com/protocol-buffers/docs/tutorials).
