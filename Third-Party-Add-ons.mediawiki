@@ -26,14 +26,17 @@ These are projects we know about implementing Protocol Buffers for other program
 * Common Lisp: [http://www.prism.gatech.edu/~ndantam3/docs/s-protobuf/]
 * Common Lisp: [http://github.com/brown/protobuf]
 * D: [http://256.makerslocal.org/wiki/index.php/ProtocolBuffer]
+* D: [https://github.com/opticron/ProtocolBuffer]
 * Dart: [https://github.com/dart-lang/dart-protobuf] (runtime) [https://github.com/dart-lang/dart-protoc-plugin] (code generator)
 * Delphi: [http://sourceforge.net/projects/protobuf-delphi/]
+* Delphi: [http://fundementals.sourceforge.net/dl.html]
 * Elixir: [https://github.com/jeremyong/exprotoc]
 * Erlang: [http://github.com/ngerakines/erlang_protobuffs/tree/master]
 * Erlang: [http://piqi.org/]
 * Erlang: [https://code.google.com/p/protoc-gen-erl/]
 * Erlang: [https://github.com/basho/erlang_protobuffs]
 * Go: [http://code.google.com/p/goprotobuf/]
+* Go: [https://github.com/akunspy/gopbuf]
 * Haskell: [http://hackage.haskell.org/package/hprotoc]
 * Haxe: [https://github.com/Atry/protoc-gen-haxe]
 * Java: [http://protobuf.googlecode.com/] (Google-official implementation)
@@ -73,6 +76,7 @@ These are projects we know about implementing Protocol Buffers for other program
 * Rust: [https://github.com/stepancheg/rust-protobuf/]
 * Scala: [http://github.com/jeffplaisance/scala-protobuf]
 * Scala: [http://code.google.com/p/protobuf-scala]
+* Scala: [https://github.com/SandroGrzicic/ScalaBuff]
 * Vala: [https://launchpad.net/protobuf-vala]
 * Visual Basic: [http://code.google.com/p/protobuf-net/]
 
@@ -130,4 +134,8 @@ There are miscellaneous other things you may find useful as a Protocol Buffers d
 * [https://github.com/Atry/sbt-cppp Sbt plugin for Protocol Buffers]
 * [https://github.com/aantono/gradle-plugin-protobuf Gradle Protobuf Plugin]
 * [https://github.com/os72/protoc-jar Multi-platform executable JAR and Java API for protoc]
-* [https://github.com/NextTuesday/py-pb-converters Python scripts to convert between Protocol Buffers and Json]
+* [https://github.com/NextTuesday/py-pb-converters Python scripts to convert between Protocol Buffers and JSON]
+* [http://visualstudiogallery.msdn.microsoft.com/4bc0f38c-b058-4e05-ae38-155e053c19c5 Visual Studio Language Service support for Protocol Buffers]
+* [https://github.com/yinqiwen/pbjson C++ library for serialization/de-serialization between Protocol Buffers and JSON.]
+* [https://github.com/estan/protoc-gen-doc Documentation generator plugin (Markdown/HTML/DocBook)]
+
