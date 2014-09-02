@@ -87,7 +87,7 @@ These are RPC implementations that work with Protocol Buffers.  Some of these ac
 * [http://zeroc.com/ice.html] (Multiple languages)
 * [http://code.google.com/p/protobuf-net/] (C#/.NET/WCF/VB)
 * [https://launchpad.net/txprotobuf/] (Python)
-* [http://code.google.com/p/protobuf-rpc/] (Python)
+* [https://github.com/modeswitch/protobuf-rpc] (Python)
 * [http://code.google.com/p/protobuf-socket-rpc/] (Java, Python)
 * [http://code.google.com/p/proto-streamer/] (Java)
 * [http://code.google.com/p/server1/] (C++)
