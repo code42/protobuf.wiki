@@ -19,7 +19,7 @@ Documentation
 Download
 --------
 
-[Download the latest version.](https://code.google.com/p/protobuf/wiki//p/protobuf/wiki/Download?tm=2?tm=2)
+[Download the latest version.](https://developers.google.com/protocol-buffers/docs/downloads)
 
 Discussion
 ----------
