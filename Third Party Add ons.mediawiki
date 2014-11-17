@@ -108,6 +108,7 @@ These are RPC implementations that work with Protocol Buffers.  Some of these ac
 * [http://code.google.com/p/protobuf-csharp-rpc/] (C#)
 * [https://github.com/thesamet/rpcz] (C++/Python, based on ZeroMQ)
 * [https://github.com/w359405949/libmaid] (C++, Python)
+* [https://github.com/madwyn/libpbrpc] (C++)
 
 ==Other Utilities==
 
