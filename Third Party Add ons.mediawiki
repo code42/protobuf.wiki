@@ -139,4 +139,4 @@ There are miscellaneous other things you may find useful as a Protocol Buffers d
 * [http://visualstudiogallery.msdn.microsoft.com/4bc0f38c-b058-4e05-ae38-155e053c19c5 Visual Studio Language Service support for Protocol Buffers]
 * [https://github.com/yinqiwen/pbjson C++ library for serialization/de-serialization between Protocol Buffers and JSON.]
 * [https://github.com/estan/protoc-gen-doc Documentation generator plugin (Markdown/HTML/DocBook)]
-
+* [https://github.com/protobufel/protobuf-el ProtoBuf with Java EE7 Expression Language 3.0; pure Java ProtoBuf Parser and Builder.]
