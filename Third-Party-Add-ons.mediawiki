@@ -87,6 +87,7 @@ These are projects we know about implementing Protocol Buffers for other program
 
 These are RPC implementations that work with Protocol Buffers.  Some of these actually work with Protocol Buffers service definitions (defined using the `service` keyword in `.proto` files) while others just use Protocol Buffers message objects.
 
+* [https://github.com/grpc/grpc] (C++, Node.js, Python, Ruby, Objective-C, PHP, C#)
 * [http://zeroc.com/ice.html] (Multiple languages)
 * [http://code.google.com/p/protobuf-net/] (C#/.NET/WCF/VB)
 * [https://launchpad.net/txprotobuf/] (Python)
