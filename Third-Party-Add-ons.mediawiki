@@ -144,4 +144,4 @@ There are miscellaneous other things you may find useful as a Protocol Buffers d
 * [https://github.com/estan/protoc-gen-doc Documentation generator plugin (Markdown/HTML/DocBook)]
 * [https://github.com/protobufel/protobuf-el ProtoBuf with Java EE7 Expression Language 3.0; pure Java ProtoBuf Parser and Builder.]
 * [https://github.com/chai2010/notepadplus-protobuf Notepad++ Syntax Highlighting for .proto files]
-* [https://github.com/ckaznocha/protoc-gen-lint Proto Linter]
+* [https://github.com/ckaznocha/protoc-gen-lint Linter for .proto files]
