@@ -2,7 +2,11 @@
 
 This page lists code related to Protocol Buffers which is developed and maintained by third parties.  You may find this code useful, but note that '''*none of these projects are affiliated with or endorsed by Google*'''; try them at your own risk.  Also note that many projects here are in the early stages of development and not production-ready.
 
-If you have a project that should be listed here, please send a message to the discussion group:
+If you have a project that should be listed here, please submit an github issue:
+
+[https://github.com/google/protobuf/issues]
+
+Or send a message to the discussion group:
 
 [http://groups.google.com/group/protobuf]
 
@@ -141,7 +145,7 @@ There are miscellaneous other things you may find useful as a Protocol Buffers d
 * [https://github.com/NextTuesday/py-pb-converters Python scripts to convert between Protocol Buffers and JSON]
 * [http://visualstudiogallery.msdn.microsoft.com/4bc0f38c-b058-4e05-ae38-155e053c19c5 Visual Studio Language Service support for Protocol Buffers]
 * [https://github.com/yinqiwen/pbjson C++ library for serialization/de-serialization between Protocol Buffers and JSON.]
-* [https://github.com/estan/protoc-gen-doc Documentation generator plugin (Markdown/HTML/DocBook)]
+* [https://github.com/estan/protoc-gen-doc Documentation generator plugin (Markdown/HTML/DocBook/...)]
 * [https://github.com/protobufel/protobuf-el ProtoBuf with Java EE7 Expression Language 3.0; pure Java ProtoBuf Parser and Builder.]
 * [https://github.com/chai2010/notepadplus-protobuf Notepad++ Syntax Highlighting for .proto files]
 * [https://github.com/ckaznocha/protoc-gen-lint Linter for .proto files]
